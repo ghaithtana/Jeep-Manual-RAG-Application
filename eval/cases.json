@@ -1,0 +1,59 @@
+[
+  {
+    "dataset_row_id": 3,
+    "question": "where can I find the available Mobile apps?",
+    "accepted": [
+      "P200-C1-1"
+    ]
+  },
+  {
+    "dataset_row_id": 9,
+    "question": "how to set up Android Auto?",
+    "accepted": [
+      "P223-C1-1"
+    ]
+  },
+  {
+    "dataset_row_id": 29,
+    "question": "What does the Door Off Mirror Kit do?",
+    "accepted": [
+      "P32-C3-1"
+    ]
+  },
+  {
+    "dataset_row_id": 45,
+    "question": "How to activate automatic dimming?",
+    "accepted": [
+      "P46-C2-1"
+    ]
+  },
+  {
+    "dataset_row_id": 49,
+    "question": "how should I charge the wireless speaker?",
+    "accepted": [
+      "P65-C2-1"
+    ]
+  },
+  {
+    "dataset_row_id": 83,
+    "question": "How to make my steering wheel heated?",
+    "accepted": [
+      "P39-C3-2"
+    ]
+  },
+  {
+    "dataset_row_id": 89,
+    "question": "How can I activate the heated seat function?",
+    "accepted": [
+      "P43-C1-1"
+    ]
+  },
+  {
+    "dataset_row_id": 155,
+    "question": "how to activate the Uconnect voice recognition system?",
+    "accepted": [
+      "P45-C2-1",
+      "P45-C2-2"
+    ]
+  }
+]
